@@ -15,6 +15,7 @@ func build() -> void:
 	box("access_end", Vector3(0, 1.7, 17), Vector3(18, 3.4, 0.4), "concrete")
 	var grate_door := add_door(Vector3(0, 0.9, 5.6), 0.0, "", Vector3(1.8, 1.4, 0.2))
 	grate_door.scale = Vector3(1.6, 1.6, 1.6)
+	grate_door.slide_height = 4.0
 	var grate_mesh := _prop_mesh("VentGrate")
 	for c in grate_door.get_children():
 		if c is MeshInstance3D and c.mesh is BoxMesh:
