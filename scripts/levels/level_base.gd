@@ -421,7 +421,7 @@ func add_vent(start: Vector3, end: Vector3, width: float = 1.4) -> void:
 	box("vent_roof", mid + Vector3(0, 1.25, 0), Vector3(width, 0.16, length), "metal", true, Vector3(0, yaw, 0))
 	box("vent_left", mid + Vector3(-width * 0.5, 0.65, 0), Vector3(0.14, 1.2, length), "rust", true, Vector3(0, yaw, 0))
 	box("vent_right", mid + Vector3(width * 0.5, 0.65, 0), Vector3(0.14, 1.2, length), "rust", true, Vector3(0, yaw, 0))
-	var grate := prop("VentGrate", start, yaw, 1.0, Vector3(width, 1.2, 0.1))
+	# Pas de grille fixe ici : c'est la porte du niveau qui la représente et qui s'ouvre.
 
 
 # ------------------------------------------------------------------ ennemis
